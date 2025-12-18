@@ -300,7 +300,7 @@ def main():
                 text_output = gr.Textbox(
                     label="📝 识别结果", 
                     lines=15,
-                    show_copy_button=True
+                    # show_copy_button=True  <-- 已移除此行以修复兼容性问题
                 )
 
         submit_btn.click(
